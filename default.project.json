@@ -1,0 +1,8 @@
+{
+  "name": "V18 UI Demo",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {"$className":"ReplicatedStorage", "V18":{"$path":"src/V18.luau"}},
+    "StarterPlayer": {"$className":"StarterPlayer", "StarterPlayerScripts":{"$className":"StarterPlayerScripts", "V18Demo":{"$path":"examples/Demo.client.luau"}}}
+  }
+}
