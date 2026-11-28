@@ -14,7 +14,7 @@ For Rojo users, `default.project.json` maps the library and demo into a test exp
 ## Quick start
 
 ```lua
-local V18 = require(game:GetService("ReplicatedStorage"):WaitForChild("V18"))
+local V18 = loadstring(game:HttpGet("https://raw.githubusercontent.com/ruulovesyou/UI/main/src/V18.luau"))()
 local Window = V18:CreateWindow({Name = "My Hub", Theme = "Original"})
 local Main = Window:CreateCategory({Name = "General", Icon = "▦"}):CreateTab("Main")
 local Settings = Main:CreateSection({Name = "Configuration", Column = 1})
